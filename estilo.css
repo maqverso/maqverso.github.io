@@ -16,4 +16,4 @@ h1 { font-size: 24px; margin: 16px 0 4px; }
 .video { display: block; text-align: center; color: #F2B705; padding: 10px; text-decoration: none; font-weight: bold; }
 ul.lista { list-style: none; padding: 0; }
 ul.lista a { display: block; background: #18232E; color: #E8ECEF; padding: 14px; border-radius: 8px; margin-bottom: 10px; text-decoration: none; font-weight: bold; }
-.embreve { text-align: center; font-weight: bold; color: #F2B705; margin: 0; }
+.produto .embreve { text-align: center; font-weight: bold; color: #F2B705; margin: 0; }
