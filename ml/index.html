@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>MAQVERSO · autorização</title>
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header><span class="marca">MAQVERSO</span></header>
+<main>
+  <h1>Autorização do Mercado Livre</h1>
+  <p class="sub" id="msg">Nenhum código recebido.</p>
+  <pre id="codigo" style="white-space:pre-wrap;word-break:break-all;background:#18232E;padding:14px;border-radius:8px;font-size:16px"></pre>
+</main>
+<script>
+  var q = new URLSearchParams(location.search);
+  var c = q.get('code'), e = q.get('error');
+  if (c) {
+    document.getElementById('msg').textContent = 'Código recebido. Ele vale poucos minutos e só funciona uma vez. Copie e salve como ML_CODE no .env:';
+    document.getElementById('codigo').textContent = c;
+  } else if (e) {
+    document.getElementById('msg').textContent = 'O Mercado Livre devolveu um erro: ' + e;
+  }
+  history.replaceState(null, '', location.pathname);
+</script>
+</body>
+</html>
