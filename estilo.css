@@ -95,3 +95,10 @@ h2.secao { font-size: 14px; letter-spacing: 2px; text-transform: uppercase; colo
 .cabeca { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: center; }
 .cabeca .titulo-ep h1 { margin-top: 0; }
 @media (max-width: 640px) { .cabeca { grid-template-columns: 130px 1fr; gap: 14px; } .cabeca .titulo-ep h1 { font-size: 21px; } .cabeca .titulo-ep p { font-size: 14px; line-height: 1.35; } .capa .tag { font-size: 11px; padding: 2px 6px; top: 6px; left: 6px; } }
+
+/* passo a passo compacto (página inicial) */
+.passos-mini { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; color: var(--suave); }
+.passos-mini li { display: flex; align-items: center; gap: 7px; }
+.passos-mini li + li::before { content: '→'; color: var(--linha); margin-right: 11px; font-weight: 700; }
+.passos-mini .num { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: var(--amarelo); color: var(--preto); font-weight: 800; font-size: 13px; align-items: center; justify-content: center; }
+@media (max-width: 640px) { .passos-mini { gap: 8px 14px; font-size: 14px; } .passos-mini li + li::before { display: none; } }
