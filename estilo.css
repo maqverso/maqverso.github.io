@@ -17,3 +17,4 @@ h1 { font-size: 24px; margin: 16px 0 4px; }
 ul.lista { list-style: none; padding: 0; }
 ul.lista a { display: block; background: #18232E; color: #E8ECEF; padding: 14px; border-radius: 8px; margin-bottom: 10px; text-decoration: none; font-weight: bold; }
 .produto .embreve { text-align: center; font-weight: bold; color: #F2B705; margin: 0; }
+.produto + .produto { margin-top: 14px; }
