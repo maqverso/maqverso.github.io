@@ -65,7 +65,7 @@ h2.secao { font-size: 14px; letter-spacing: 2px; text-transform: uppercase; colo
 .capa .tag { position: absolute; top: 12px; left: 12px; background: var(--amarelo); color: var(--preto); font-weight: 800; font-size: 14px; padding: 4px 10px; border-radius: 6px; }
 .titulo-ep h1 { font-size: clamp(26px, 5.5vw, 36px); margin: 18px 0 4px; line-height: 1.2; }
 .titulo-ep p { color: var(--suave); margin: 0; }
-.produtos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.produtos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px; }
 .produto { background: var(--painel); border: 1px solid var(--linha); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; }
 .produto .rot { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--amarelo); }
 .produto h3 { font-size: 21px; margin: 4px 0 8px; }
